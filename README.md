@@ -4,7 +4,7 @@
 > 3D 복셀 편집국에서 펼쳐지는 한국 언론사 기자들의 가상 정기인사 시뮬레이션 게임
 
 - **라이브 서비스**: [https://raspos.github.io/personnel-craft/](https://raspos.github.io/personnel-craft/)
-- **개발 & 기획**: databrew ([https://raspos.github.io/databrew](https://raspos.github.io/databrew))
+- **개발 & 기획**: databrew ([https://databrew.co.kr](https://databrew.co.kr))
 
 ---
 

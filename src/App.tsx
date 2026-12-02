@@ -348,7 +348,7 @@ export const App: React.FC = () => {
         <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-3 text-[11px] text-slate-500 break-keep">
           <div>
             © <a
-              href="https://raspos.github.io/databrew"
+              href="https://databrew.co.kr"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sky-400 hover:text-sky-300 underline font-bold transition-colors"
